@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Omar Soliman | Front-End Developer</title>
+
+    <meta name="description" content="Omar Soliman, Front-End Developer specialized in React, Next.js, and TypeScript. Meta Certified & Route Academy Graduate." />
+    <meta name="author" content="Omar Soliman" />
+    <link rel="icon" type="image/x-icon" href="assets/imgs/favicon.png" />
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Tajawal:wght@200..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    
+    <link rel="stylesheet" href="/assets/css/style.css" />
+  </head>
+  <body class="font-tajawal bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-white transition-colors duration-300">
+
+    <nav id="header" class="fixed top-0 left-0 right-0 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md z-50 border-b border-slate-200 dark:border-slate-800">
+      <div class="container mx-auto px-4 md:px-8 py-5 flex justify-between items-center">
+        <div class="text-2xl font-bold bg-linear-to-r from-primary to-secondary bg-clip-text text-transparent">Omar Soliman</div>
+        
+        <div class="nav-links hidden md:flex gap-8 items-center">
+          <a class="hover:text-primary transition-colors" href="#hero-section">Home</a>
+          <a class="hover:text-primary transition-colors" href="#about">About</a>
+          <a class="hover:text-primary transition-colors" href="#portfolio">Projects</a>
+          <a class="hover:text-primary transition-colors" href="#experience">Certifications</a>
+          <a class="hover:text-primary transition-colors" href="#contact">Contact</a>
+
+          <!-- Theme Toggle Button (Taken from Code 1) -->
+          <button
+            id="theme-toggle-button"
+            class="relative w-16 h-8 bg-slate-200 dark:bg-slate-700 rounded-full transition-all duration-300 hover:ring-2 hover:ring-primary/50 focus:outline-none"
+            aria-label="Toggle Dark Mode"
+            type="button"
+          >
+            <span class="theme-toggle-circle absolute top-1 left-1 w-6 h-6 bg-white dark:bg-slate-800 rounded-full shadow-md flex items-center justify-center transition-transform duration-300 dark:translate-x-8">
+              <i class="fa-solid fa-sun text-amber-500 text-sm dark:opacity-0"></i>
+              <i class="fa-solid fa-moon text-indigo-400 text-sm absolute opacity-0 dark:opacity-100"></i>
+            </span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <!-- Hero Section with Animated Rings -->
+      <section id="hero-section" class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
+        <div class="container mx-auto px-4 md:px-8 z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="text-center lg:text-left">
+              <div class="inline-flex items-center gap-3 bg-emerald-500/10 border border-emerald-500/30 rounded-full px-5 py-2 mb-8">
+                <span class="relative flex h-2 w-2"><span class="animate-ping absolute h-full w-full rounded-full bg-emerald-400"></span><span class="relative h-2 w-2 bg-emerald-500 rounded-full"></span></span>
+                <span class="text-sm font-semibold text-emerald-600 dark:text-emerald-400">Available for Freelance Opportunities</span>
+              </div>
+              <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight">
+                I'm <span class="text-primary">Omar Soliman</span> <br/>
+                Junior Front-End Developer
+              </h1>
+              <p class="text-lg md:text-xl text-slate-600 dark:text-slate-400 mb-10 max-w-xl mx-auto lg:mx-0">
+                Crafting professional user interfaces with <span class="text-primary">React & Next.js</span>. Combining sociological insights with programming passion to build interactive digital experiences.
+              </p>
+              <div class="flex flex-wrap justify-center lg:justify-start gap-4">
+                <a href="#portfolio" class="bg-linear-to-r from-primary to-secondary px-8 py-4 rounded-2xl font-bold text-white shadow-lg">View My Work</a>
+                <a href="https://github.com/OmarSoliman07" target="_blank" class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-8 py-4 rounded-2xl font-bold">GitHub <i class="fa-brands fa-github ml-2"></i></a>
+              </div>
+            </div>
+
+            <!-- Profile with Animated Rings (Taken from Code 1) -->
+            <div class="relative flex justify-center">
+              <!-- Decorative Rings -->
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="w-[350px] h-[350px] md:w-[450px] md:h-[450px] rounded-full border-2 border-dashed border-primary/30 animate-spin" style="animation-duration: 30s"></div>
+              </div>
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="w-[280px] h-[280px] md:w-[380px] md:h-[380px] rounded-full border-2 border-dashed border-secondary/20 animate-spin" style="animation-duration: 20s; animation-direction: reverse"></div>
+              </div>
+
+              <!-- Profile Image Container -->
+              <div class="relative z-10">
+                <div class="absolute -inset-3 bg-gradient-to-br from-primary via-secondary to-accent rounded-full opacity-75 blur-sm animate-pulse"></div>
+                <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white dark:border-slate-900">
+                  <img src="/assets/imgs/hero-section-img-Dsy3Av-w.jpg" alt="Omar Soliman" class="w-full h-full object-cover" />
+                </div>
+                <!-- Floating Tech Icons -->
+                <div class="absolute -top-4 -right-4 bg-white dark:bg-slate-800 rounded-2xl p-3 shadow-xl animate-bounce" style="animation-duration: 3s">
+                  <i class="fa-brands fa-react text-3xl text-[#61DAFB]"></i>
+                </div>
+                <div class="absolute bottom-1/4 -left-6 bg-white dark:bg-slate-800 rounded-2xl p-3 shadow-xl animate-bounce" style="animation-duration: 2s; animation-delay: 1s">
+                  <i class="fa-brands fa-js text-3xl text-yellow-400"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="py-24 bg-white dark:bg-slate-900/50">
+        <div class="container mx-auto px-4 max-w-7xl">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="order-2 lg:order-1">
+              <h2 class="text-4xl font-black mb-6">About <span class="text-primary">Omar</span></h2>
+              <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
+                Sociology student at Ain Shams University, providing me with a unique perspective on user behavior and digital interaction. I bridge the gap between human needs and technical solutions.
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="p-4 bg-slate-100 dark:bg-slate-800 rounded-xl">
+                  <h4 class="font-bold text-primary">Education</h4>
+                  <p class="text-sm">Arts, Ain Shams (2027)</p>
+                </div>
+                <div class="p-4 bg-slate-100 dark:bg-slate-800 rounded-xl">
+                  <h4 class="font-bold text-secondary">Tech Stack</h4>
+                  <p class="text-sm">React & TypeScript Focus</p>
+                </div>
+              </div>
+            </div>
+            <div class="order-1 lg:order-2 bg-slate-900 rounded-2xl p-6 font-mono text-sm text-slate-200 shadow-2xl" dir="ltr">
+              <p class="text-slate-500">// Terminal Info</p>
+              <p><span class="text-purple-400">const</span> <span class="text-blue-400">omar</span> = {</p>
+              <p class="ml-4">skills: ["HTML5", "Tailwind", "JavaScript", "React.js", "Next.js"],</p>
+              <p class="ml-4">tools: ["Git", "Postman", "Figma"],</p>
+              <p class="ml-4">currently: "Building E-commerce projects"</p>
+              <p>};</p>
+            </div>
+          </div>
+        </div>
+      </section>
+<section id="portfolio" class="py-24 bg-slate-50 dark:bg-slate-950">
+  <div class="container mx-auto px-4 max-w-7xl text-center">
+    <h2 class="text-4xl font-black mb-4">Featured <span class="text-secondary">Projects</span></h2>
+    <div class="w-24 h-1.5 bg-linear-to-r from-primary to-secondary mx-auto rounded-full mb-12"></div>
+
+    <div class="flex justify-center gap-4 mb-12 flex-wrap" id="portfolio-filters">
+      <button class="portfolio-filter active px-8 py-3 rounded-xl bg-linear-to-r from-primary to-secondary text-white font-bold transition-all duration-300" data-filter="all">All</button>
+      <button class="portfolio-filter px-8 py-3 rounded-xl bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 font-bold transition-all" data-filter="web">Web Apps</button>
+      <button class="portfolio-filter px-8 py-3 rounded-xl bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 font-bold transition-all" data-filter="e-commerce">E-Commerce</button>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+      </div>
+  </div>
+</section>
+
+      <!-- Certifications Section -->
+      <section id="experience" class="py-24 bg-slate-50 dark:bg-transparent">
+        <div class="container mx-auto px-4 max-w-7xl">
+          <h2 class="text-4xl font-black mb-16 text-center">Certifications <span class="text-primary">& Education</span></h2>
+          <div class="space-y-8 max-w-3xl mx-auto">
+            <div class="flex gap-6 p-6 bg-white dark:bg-slate-800 rounded-2xl border-l-4 border-primary shadow-sm">
+              <i class="fa-solid fa-certificate text-3xl text-primary shrink-0"></i>
+              <div>
+                <h3 class="text-xl font-bold">Meta Front-End Developer Professional Certificate</h3>
+                <p class="text-slate-500">Completed February 2026. Intensive professional training by Meta.</p>
+              </div>
+            </div>
+            <div class="flex gap-6 p-6 bg-white dark:bg-slate-800 rounded-2xl border-l-4 border-secondary shadow-sm">
+              <i class="fa-solid fa-graduation-cap text-3xl text-secondary shrink-0"></i>
+              <div>
+                <h3 class="text-xl font-bold">Route Academy Front-End Program</h3>
+                <p class="text-slate-500">Advanced specialization in React and Next.js applications.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+  
+      <section id="contact" class="py-24">
+        <div class="container mx-auto px-4 max-w-7xl text-center">
+          <h2 class="text-4xl font-black mb-8">Let's Talk About <span class="text-primary">Your Project</span></h2>
+          <div class="flex flex-wrap gap-6 justify-center mt-12">
+            <!-- Email -->
+            <a href="mailto:omarsoliman2004@gmail.com" class="p-6 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl hover:scale-105 transition-transform flex items-center gap-4 shadow-sm w-full md:w-auto">
+              <i class="fa-solid fa-envelope text-2xl text-primary"></i>
+              <span class="font-bold">omarsoliman2004@gmail.com</span>
+            </a>
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/omar-soliman-profile" target="_blank" class="p-6 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl hover:scale-105 transition-transform flex items-center gap-4 shadow-sm w-full md:w-auto">
+              <i class="fa-brands fa-linkedin text-2xl text-blue-600"></i>
+              <span class="font-bold">LinkedIn Profile</span>
+            </a>
+            <!-- GitHub (Added your link here) -->
+            <a href="https://github.com/OmarSoliman07" target="_blank" class="p-6 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl hover:scale-105 transition-transform flex items-center gap-4 shadow-sm w-full md:w-auto">
+              <i class="fa-brands fa-github text-2xl text-slate-900 dark:text-white"></i>
+              <span class="font-bold">GitHub Profile</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- Scroll to Top Button -->
+<button id="scroll-top" class="fixed bottom-8 left-8 w-12 h-12 bg-primary text-white rounded-full shadow-lg items-center justify-center transition-all duration-300 opacity-0 invisible hover:-translate-y-2 z-50 flex">
+    <i class="fa-solid fa-arrow-up text-xl"></i>
+</button>
+    </main>
+
+    <footer class="py-12 border-t border-slate-200 dark:border-slate-800 text-center text-slate-500">
+      <p>&copy; 2026 Omar Soliman. All rights reserved.</p>
+    </footer>
+
+    <script src="./assets/js/index.js"></script>
+  </body>
+</html>
